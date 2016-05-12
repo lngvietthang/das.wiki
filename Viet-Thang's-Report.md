@@ -9,3 +9,8 @@
 | Prepare Data | TODO |       |
 
 Some Dataset's statistical information:
+![Number of Documents](https://github.com/lngvietthang/das/blob/master/stats-info/ND.png)
+![Vocabulary Size](https://github.com/lngvietthang/das/blob/master/stats-info/VS.png)
+![Average number of words](https://github.com/lngvietthang/das/blob/master/stats-info/ANW.png)
+![Average number of sentences](https://github.com/lngvietthang/das/blob/master/stats-info/ANS.png)
+![Average number of new words](https://github.com/lngvietthang/das/blob/master/stats-info/ANNW.png)
