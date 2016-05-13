@@ -1,6 +1,5 @@
 #CNN/Dailymail Dataset Statistical Information:
-
-|     |CNN    | DailyMail    |
+|     | CNN    | DailyMail    |
 |---- |----:|----:|
 | Number of Document | 2 | 4 |
 | The Content Vocabulary Size | 541 | 1285 |
@@ -10,4 +9,3 @@
 | The Average Number of Sentences in Content | 42 | 48 |
 | The Average Number of Sentences in Highlight | 4 | 6 |
 | The Average Number of New Words in Highlight | 8 | 7 |
-
