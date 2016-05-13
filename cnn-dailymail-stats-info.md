@@ -1,4 +1,5 @@
-CNN/Dailymail Dataset Statistical Information:|     |CNN    | DailyMail    |
+CNN/Dailymail Dataset Statistical Information:
+|     |CNN    | DailyMail    |
 |---- |----:|----:|
 | Number of Document | 2 | 4 |
 | The Content Vocabulary Size | 541 | 1285 |
