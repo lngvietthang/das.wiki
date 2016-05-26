@@ -1,10 +1,19 @@
 # Viet Thang's Report
 
-## April 12
+## May 26
+| Works  | Status  | Note  |
+|----   |:----:    |----:  |
+|Working in Image QA Project | In progress |       |
+| Prepare Data | TODO |       |
+| Train the basic Encoder-Decoder Architecture | TODO |       |
+| Extract N import setences | TODO |       |
+
+
+## May 12
 | Works  | Status  | Note  |
 |----   |:----:    |----:  |
 | Download Data CNN/DailyMail       | Finish        |       |
-| Preprocess Data CNN/DailyMail       | In progress        | 75%      |
+| Preprocess Data CNN/DailyMail       | Finish        |       |
 | Get dataset's statistical information       | Finish        |       |
 | Prepare Data | TODO |       |
 
